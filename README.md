@@ -1,66 +1,89 @@
-# Althea Tiara Cleofas (Ara) — Personal Professional Portfolio (`thegoated.ara-portfolio`)
+# Althea Tiara Cleofas
 
-A modern, responsive personal portfolio website for **Althea Tiara Cleofas** (**Ara** / `thegoated.ara`), built with React, TypeScript, Tailwind CSS, Motion, and Vite. Designed with a Dark Modern Professional aesthetic (defaulting to dark mode with a persistent dark/light theme toggle).
+**Game Testing | Quality Assurance | Community Management | Player Support | Administrative Support**
 
-## Features
+## About Me
 
-- **Animated Intro Screen**: Smooth blur-to-clear text reveal and subtle ambient lighting on every fresh visit, transitioning cleanly to the **About Me** section aligned below the sticky header.
-- **Dark Modern Professional Design**: Default dark mode on first visit with a light mode toggle saved in `localStorage` (independent of OS theme preferences), plus full `prefers-reduced-motion` accessibility support.
-- **Responsive Navigation**: Smooth-scrolling desktop navigation with active section indicator, `"Portfolio"` header branding, and an accessible animated mobile menu.
-- **Complete Portfolio Sections**:
-  - **Home / Hero**: Full professional name, four core specialties, introduction, and action buttons (`View My Portfolio`, `Explore My Experience`, `Contact Me`, and `Download Resume`).
-  - **About Me**: Includes full name (`Althea Tiara Cleofas`), preferred name (`Ara`), focus areas, and professional background.
-  - **Professional Experience**: Vertical timeline featuring WildByte Studios, Lokalidad Studio — Merkado, and GamerzNet Computer Shop.
-  - **Core Competencies & Technical Proficiency**: Organized skills and tool categories without artificial ratings.
-  - **Education & Professional Development**: Verified academic background and online training details.
-  - **Selected Portfolios**: Five direct links to specialized GitHub portfolio folders.
-  - **Let's Connect**: Clickable contact cards for Email (with quick-copy), GitHub, Discord, Facebook, and Telegram.
-- **Official Resume PDF**: Opens `public/assets/resume.pdf` directly in a new browser tab with built-in preview and download support.
-- **Local Hostname & HTTPS GitHub Pages Ready**: Serves from `/` locally at `http://thegoated.ara-portfolio` during development and builds with `base: '/professional-portfolio/'` for secure HTTPS hosting at `https://thegoatedara.github.io/professional-portfolio/`.
+I am an aspiring professional with hands-on experience in Roblox game testing, quality assurance, Discord community support, ticket handling, and administrative work.
 
-## Project Structure
+I currently work as a Lead Game Tester at WildByte Studios, where I coordinate testing activities, assign tasks, review bug reports, and personally test game features to identify issues.
 
-```text
-├── .github/workflows/deploy.yml   # GitHub Actions workflow for GitHub Pages (HTTPS)
-├── index.html                     # HTML entry point, HTTPS metadata, and theme bootstrap
-├── public/
-│   └── assets/
-│       └── resume.pdf             # Official resume PDF opened by "Download Resume"
-├── src/
-│   ├── components/                # Modular UI sections (IntroScreen, Navbar, Hero, About, etc.)
-│   ├── data/
-│   │   └── portfolioData.ts       # Editable portfolio content, links, and experience data
-│   ├── App.tsx                    # Main application shell, scroll alignment, and theme state
-│   ├── index.css                  # Tailwind CSS v4 styles, dark variant, and reduced-motion rules
-│   └── main.tsx                   # React entry point
-├── preview-windows.bat            # Windows 11 launcher for http://thegoated.ara-portfolio
-├── package.json                   # Project identity, dependencies, and npm scripts
-├── package-lock.json              # Locked dependency versions for reproducible installs
-├── vite.config.ts                 # Vite config (host allowance and /professional-portfolio/ build base)
-├── README.md                      # Project overview
-└── WEBSITE-SETUP.md               # Beginner guide: Windows hosts, port 80, editing, & HTTPS deployment
-```
+I also gained experience at Lokalidad Studio through its Roblox game, Merkado, where I handled game testing, community support, and Discord ticket assistance. Previously, I worked as an Admin Staff member at GamerzNet Computer Shop for one year.
 
-## Quick Commands
+I am adaptable, detail-oriented, and willing to learn new tools and processes while continuing to develop my professional skills.
 
-```bash
-# Install dependencies
-npm install
+## Work Experience
 
-# Run local development server at http://thegoated.ara-portfolio (port 80)
-npm run dev:local-domain
+### WildByte Studios
+**Lead Game Tester**
 
-# Run local development server on port 3000 (http://localhost:3000)
-npm run dev
+- Assign and coordinate testing tasks.
+- Review submitted bug reports and testing feedback.
+- Coordinate with testers to organize testing activities.
+- Personally test gameplay, features, and updates.
+- Help identify issues and maintain organized testing reports.
 
-# Type-check with TypeScript
-npm run lint
+### Lokalidad Studio – Merkado
+**Game Tester | Community Support Staff | Discord Ticket Support**
 
-# Build production files into dist/
-npm run build
+- Test gameplay, features, and updates.
+- Identify and report bugs and other game issues.
+- Assist community members with questions and concerns.
+- Handle player inquiries through Discord support tickets.
+- Escalate unresolved or complex concerns to moderators, management, or developers.
 
-# Preview production build locally
-npm run preview
-```
+### GamerzNet Computer Shop
+**Administrative Staff | December 2023 – December 2024**
 
-For beginner-friendly instructions on Windows 11 hosts setup, checking port 80, editing content, deploying to GitHub Pages, and connecting a future public custom domain, see **`WEBSITE-SETUP.md`**.
+- Assist customers with their concerns and inquiries.
+- Monitor PC usage and rental time.
+- Record and monitor daily sales.
+- Check and monitor store inventory.
+- Report daily operational issues.
+- Handle minor shop concerns and refer more complex technical issues to the appropriate person.
+
+## Core Skills
+
+- Game Testing and Quality Assurance
+- Bug Identification and Reporting
+- Bug Report Review
+- Testing Coordination
+- Discord Community Management
+- Player and Customer Support
+- Discord Ticket Handling
+- Issue Escalation
+- Administrative Support
+- Data Entry and Recording
+- Documentation and File Organization
+- Basic Computer Troubleshooting
+- Communication and Teamwork
+
+## Technical Skills & Tools
+
+- Roblox
+- Discord
+- Microsoft Word
+- Microsoft Excel
+- Microsoft PowerPoint
+- Microsoft Teams
+- Google Docs
+- Google Sheets
+- Google Drive
+- Windows OS
+
+## Education & Training
+
+- **Senior High School Graduate** – Information and Communications Technology (ICT), June 2022
+- **TESDA Computer Systems Servicing NC II** – Online Training, 2023
+
+## My Portfolios
+
+- [Game Testing & Quality Assurance](https://github.com/thegoatedara/professional-portfolio/tree/main/game-testing-qa)
+- [Community Management](https://github.com/thegoatedara/professional-portfolio/tree/main/community-management)
+- [Ticket Support](https://github.com/thegoatedara/professional-portfolio/tree/main/ticket-support)
+- [Customer Service](https://github.com/thegoatedara/professional-portfolio/tree/main/customer-service)
+- [Admin & Data Entry](https://github.com/thegoatedara/professional-portfolio/tree/main/admin-data-entry)
+
+## Career Interests
+
+I am open to opportunities in game testing, quality assurance, community management, player support, customer service, ticket support, administrative assistance, and data entry. I am willing to learn, adapt, and contribute to a team while gaining more professional experience.
