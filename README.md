@@ -1,4 +1,4 @@
-# Althea Tiara Cleofas
+# Hello, I'm Ara! 
 
 **Game Testing | Quality Assurance | Community Management | Player Support | Administrative Support**
 
